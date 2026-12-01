@@ -19,7 +19,8 @@ while True:
     # Read the plate number and make sure it is not empty
     while True:
         plate = input("Plate: ")
-        plate = plate.strip().upper()
+        plate = plate.strip()
+        plate = plate.upper()
         if plate == "":
             print("Error: plate number cannot be empty. Please try again.")
         else:
@@ -58,7 +59,8 @@ while True:
     # Ask the user to continue (only yes or no are accepted)
     while True:
         answer = input("Continue? (yes/no): ")
-        answer = answer.strip().lower()
+        answer = answer.strip()
+        answer = answer.lower()
         if answer == "yes" or answer == "no":
             break
         else:
