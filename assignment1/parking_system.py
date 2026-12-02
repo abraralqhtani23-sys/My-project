@@ -10,15 +10,15 @@ while True:
   plate=plate.strip()
   plate=plate.upper()
   while len(plate)==0:
-    print('Error! the plate cannot be empty')
-    plate=input('Enter plate number: ')
-    plate=plate.strip()
-    plate=plate.upper()
+     print('Error! the plate cannot be empty')
+     plate=input('Enter plate number: ')
+     plate=plate.strip()
+     plate=plate.upper()
   hours=0
   while hours<=0:
     try:
       hours=int(input('Enter the hours: '))
-      if hours<=0:
+      if hours <=0:
         print('Error! hours must be greater than zero')
     except:
       print('Error! enter a whole number')
@@ -48,8 +48,8 @@ while True:
         user_answer=None
   if user_answer=='no':
     break
-  print()
+  print('----')
 # Show the results of the day
 print('----- Daily Summary -----')
-print('Total Vehicles:',vehicles)
-print('Total Revenue:',revenue,'SAR')
+print('Total vehichles:',vehicles)
+print('Total revenue:',revenue,'SAR')
