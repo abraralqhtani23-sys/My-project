@@ -48,6 +48,7 @@ while True:
         user_answer=None
   if user_answer=='no':
     break
+  print()
 # Show the results of the day
 print('----- Daily Summary -----')
 print('Total Vehicles:',vehicles)
